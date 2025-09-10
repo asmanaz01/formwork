@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        body {
+          font-family: Arial, sans-serif;
+          background: #eef3f9;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 100vh;
+        }
+    
+        form {
+          background: #fff;
+          padding: 25px 30px;
+          border-radius: 12px;
+          box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+          width: 380px;
+        }
+    
+        h2 {
+          text-align: center;
+          color: #333;
+          margin-bottom: 20px;
+        }
+    
+        label {
+          font-weight: bold;
+          color: #444;
+          display: block;
+          margin-bottom: 6px;
+        }
+    
+        input[type="text"],
+        input[type="date"],
+        input[type="number"],
+        input[type="email"],
+        input[type="password"] {
+          width: 100%;
+          padding: 10px;
+          margin-bottom: 15px;
+          border: 1px solid #ccc;
+          border-radius: 6px;
+          font-size: 14px;
+          transition: border 0.3s;
+        }
+    
+        input:focus {
+          border: 1px solid #007BFF;
+          outline: none;
+        }
+    
+        input[type="submit"] {
+          background: #28a745;
+          color: white;
+          border: none;
+          padding: 12px;
+          border-radius: 6px;
+          cursor: pointer;
+          width: 100%;
+          font-size: 16px;
+          transition: background 0.3s;
+        }
+    
+        input[type="submit"]:hover {
+          background: #218838;
+        }
+      </style>
+</head>
+<body>
+    <!-- asma naz task 2 -->
+    
+    <form>
+        <h2>Student Registration Form</h2>
+        <label>Name: </label>
+        <input type="text" name="name" required><br><br>
+
+        <label>DOB: </label>
+        <input type="date" name="dob" required><br><br>
+
+        <label>Roll Number: </label>
+        <input type="number" name="roll" required><br><br>
+
+        <label>Email: </label>
+        <input type="email" name="email" required><br><br>
+
+        <label>Password: </label>
+        <input type="password" name="password" required><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
